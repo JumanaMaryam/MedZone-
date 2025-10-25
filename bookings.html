@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book an Appointment</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <header>
+  <div class="logo-container">
+    <img src="images/logo.jpeg" alt="MedZone Logo">
+    <h1>MedZone</h1>
+  </div>
+
+  <nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="bookings.html">Bookings</a>
+    <a href="available.html">Available</a>
+  </nav>
+</header>
+
+    <div class="container">
+        <h2>Book an Appointment</h2>
+        <form id="bookingForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <select id="doctor" required>
+                <option value="">Select Doctor</option>
+            </select>
+            <input type="date" id="date" required>
+            <button type="submit">Book Appointment</button>
+        </form>
+
+        <h3>Your Bookings</h3>
+        <ul id="bookingsList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+<footer>
+    &copy; 2025 MedZone. All rights reserved.
+</footer>
+</html>

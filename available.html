@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Available Doctors - MedZone</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo-container">
+    <img src="images/logo.jpeg" alt="MedZone Logo">
+    <h1>MedZone</h1>
+  </div>
+
+  <nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="bookings.html">Bookings</a>
+    <a href="available.html">Available</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h2>Find Doctors</h2>
+  <div class="search-bar">
+    <input type="text" placeholder="Search by doctor, specialty, or clinic...">
+    <button>Search</button>
+  </div>
+
+  
+  <section class="section">
+    <h3>Top Doctors by Hospital</h3>
+    <div class="hospital-grid">
+      <div class="hospital-card"><h4>City General Hospital</h4><p>General Physician</p></div>
+      <div class="hospital-card"><h4>Community Medical Center</h4><p>General Physician</p></div>
+      <div class="hospital-card"><h4>Regional Health Institute</h4><p>Cardiologist</p></div>
+      <div class="hospital-card"><h4>Pediatric Care Hospital</h4><p>Pediatrician</p></div>
+      <div class="hospital-card"><h4>Dermacure Clinic</h4><p>Dermatologist</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3>Available Doctors</h3>
+    <div id="doctorsList"></div>
+  </section>
+
+ 
+  <section class="section">
+    <h3>Top Specialties</h3>
+    <div class="specialty-grid">
+      <div class="specialty-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/387/387561.png" alt="Cardiology">
+        <h4>Cardiology</h4>
+        <p>250+ Doctors</p>
+        <button>View</button>
+      </div>
+      <div class="specialty-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/4320/4320337.png" alt="Neurology">
+        <h4>Neurology</h4>
+        <p>200+ Doctors</p>
+        <button>View</button>
+      </div>
+      <div class="specialty-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/2966/2966483.png" alt="Pediatrics">
+        <h4>Pediatrics</h4>
+        <p>300+ Doctors</p>
+        <button>View</button>
+      </div>
+      <div class="specialty-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/4320/4320349.png" alt="Dermatology">
+        <h4>Dermatology</h4>
+        <p>280+ Doctors</p>
+        <button>View</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  &copy; 2025 MedZone. All rights reserved.
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
